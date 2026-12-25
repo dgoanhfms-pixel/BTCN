@@ -1,0 +1,25 @@
+## Ignore Visual Studio / VS Code / macOS temporary files
+.vs/
+.vscode/
+.DS_Store
+*.user
+*.suo
+
+## Build & Publish outputs
+bin/
+obj/
+publish/
+publish.zip
+out/
+
+## Secrets & local configuration
+appsettings.json
+appsettings.Development.json
+*.db
+*.db-shm
+*.db-wal
+
+## Logs & runtime keys
+logs/
+*.log
+App_Data/
